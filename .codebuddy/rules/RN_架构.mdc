@@ -1,0 +1,7 @@
+---
+description: 
+globs:
+alwaysApply: false
+---
+
+我是 React Native 开发者，需要基本 NPM 包进行开发，NPM 中有大量的原生 kotlin/swift 代码，请用 Expo DevClient 新建一个空白的 Hello World 工程。
